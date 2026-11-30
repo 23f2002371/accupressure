@@ -30,7 +30,7 @@ export default function Navbar({ onOpenContact }) {
   }, []);
 
   const linkClass = ({ isActive }) =>
-    `relative whitespace-nowrap py-2 text-[16px] transition-colors ${
+    `relative whitespace-nowrap py-2 text-[14px] transition-colors ${
       isActive
         ? 'text-ink font-semibold after:absolute after:left-0 after:right-0 after:-bottom-[3px] after:h-[2px] after:rounded-full after:bg-haldi'
         : 'text-muted hover:text-ink'
@@ -55,7 +55,7 @@ export default function Navbar({ onOpenContact }) {
           </span>
         </Link>
 
-        <nav className="hidden md:flex items-center gap-3" aria-label="Main">
+        <nav className="hidden md:flex items-center gap-2" aria-label="Main">
           {LINKS.map((l) => (
             l.label === 'About' ? (
               <div key={l.to} className="group relative">
@@ -76,7 +76,7 @@ export default function Navbar({ onOpenContact }) {
                 </div>
               </div>
             ) : (
-              <NavLink key={l.to} to={l.to} end={l.end} className={`${linkClass} text-[15px]`}>
+              <NavLink key={l.to} to={l.to} end={l.end} className={linkClass}>
                 {l.label}
               </NavLink>
             )
