@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="400" height="400" fill="none" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                <rect fill="#111827" height="50" rx="8" width="50" x="10" y="10" />
+                <rect fill="#FFFFFF" height="34" rx="4" width="34" x="18" y="18" />
+                <rect fill="#111827" height="22" rx="3" width="22" x="24" y="24" />
+
+                <rect fill="#111827" height="50" rx="8" width="50" x="140" y="10" />
+                <rect fill="#FFFFFF" height="34" rx="4" width="34" x="148" y="18" />
+                <rect fill="#111827" height="22" rx="3" width="22" x="154" y="24" />
+
+                <rect fill="#111827" height="50" rx="8" width="50" x="10" y="140" />
+                <rect fill="#FFFFFF" height="34" rx="4" width="34" x="18" y="148" />
+                <rect fill="#111827" height="22" rx="3" width="22" x="24" y="154" />
+
+                <rect fill="#111827" height="8" rx="2" width="8" x="70" y="15" />
+                <rect fill="#111827" height="8" rx="2" width="16" x="85" y="15" />
+                <rect fill="#111827" height="18" rx="2" width="8" x="110" y="15" />
+                <rect fill="#111827" height="8" rx="2" width="8" x="125" y="20" />
+                <rect fill="#111827" height="8" rx="2" width="18" x="70" y="32" />
+                <rect fill="#111827" height="15" rx="2" width="8" x="95" y="30" />
+                <rect fill="#111827" height="8" rx="2" width="12" x="120" y="38" />
+                <rect fill="#111827" height="16" rx="2" width="8" x="15" y="70" />
+                <rect fill="#111827" height="8" rx="2" width="18" x="30" y="75" />
+                <rect fill="#111827" height="8" rx="2" width="22" x="15" y="95" />
+                <rect fill="#111827" height="12" rx="2" width="15" x="45" y="90" />
+                <rect fill="#111827" height="15" rx="2" width="10" x="25" y="115" />
+                <rect fill="#111827" height="8" rx="2" width="15" x="45" y="115" />
+                <rect fill="#111827" height="10" rx="2" width="10" x="70" y="65" />
+                <rect fill="#111827" height="10" rx="2" width="10" x="120" y="65" />
+                <rect fill="#111827" height="8" rx="2" width="20" x="140" y="70" />
+                <rect fill="#111827" height="8" rx="2" width="15" x="170" y="75" />
+                <rect fill="#111827" height="18" rx="2" width="10" x="145" y="88" />
+                <rect fill="#111827" height="8" rx="2" width="20" x="165" y="95" />
+                <rect fill="#111827" height="8" rx="2" width="18" x="140" y="115" />
+                <rect fill="#111827" height="15" rx="2" width="12" x="168" y="112" />
+                <rect fill="#111827" height="8" rx="2" width="15" x="70" y="125" />
+                <rect fill="#111827" height="15" rx="2" width="12" x="95" y="125" />
+                <rect fill="#111827" height="8" rx="2" width="15" x="115" y="125" />
+                <rect fill="#111827" height="18" rx="2" width="8" x="70" y="145" />
+                <rect fill="#111827" height="8" rx="2" width="18" x="85" y="150" />
+                <rect fill="#111827" height="12" rx="2" width="8" x="110" y="145" />
+                <rect fill="#111827" height="8" rx="2" width="20" x="125" y="150" />
+                <rect fill="#111827" height="15" rx="2" width="15" x="155" y="145" />
+                <rect fill="#111827" height="20" rx="2" width="10" x="178" y="145" />
+                <rect fill="#111827" height="8" rx="2" width="25" x="70" y="172" />
+                <rect fill="#111827" height="18" rx="2" width="12" x="105" y="170" />
+                <rect fill="#111827" height="12" rx="2" width="18" x="125" y="168" />
+                <rect fill="#111827" height="8" rx="2" width="30" x="150" y="172" />
+
+                
+                <rect fill="#FFFFFF" height="48" rx="10" width="48" x="76" y="76" />
+                <rect fill="#0F766E" height="38" rx="8" width="38" x="81" y="81" />
+                <path d="M100 89 L109 93 L109 101 C109 107 100 112 100 112 C100 112 91 107 91 101 L91 93 Z" fill="#FFFFFF" />
+              </svg>
