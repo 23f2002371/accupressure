@@ -4,23 +4,23 @@ export default {
   theme: {
     extend: {
       colors: {
-        ink: "#243044",
-        muted: "#607080",
-        faint: "#8c99a8",
-        line: "#e1e6ec",
-        paper: "#fdfcfb",
-        wash: "#f5f7fa",
+        ink: "#17324a",
+        muted: "#557386",
+        faint: "#8299a7",
+        line: "#d4e7ed",
+        paper: "#fbfeff",
+        wash: "#eef9fb",
         brand: {
-          DEFAULT: "#365b86",
-          dark: "#28466a",
-          soft: "#e7eef7",
+          DEFAULT: "#0f6176",
+          dark: "#0a4353",
+          soft: "#dff3f7",
         },
         haldi: {
-          DEFAULT: "#c87941",
-          soft: "#f8ebe2",
-          dark: "#8f4b24",
+          DEFAULT: "#2b9aaa",
+          soft: "#e4f7fa",
+          dark: "#166c7b",
         },
-        footer: "#1f2c3d",
+        footer: "#123b4a",
         danger: "#b42318",
       },
       fontFamily: {

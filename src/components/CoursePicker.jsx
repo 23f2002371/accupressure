@@ -72,7 +72,7 @@ export default function CoursePicker() {
                 onClick={() => setSelectedId(course.id)}
                 className={`relative w-full text-left rounded-xl border px-5 py-4 transition-colors ${
                   active
-                    ? 'bg-haldi-soft border-haldi shadow-[inset_4px_0_0_#c87941]'
+                    ? 'bg-haldi-soft border-haldi shadow-[inset_4px_0_0_#2b9aaa]'
                     : 'bg-white border-line hover:border-[#c4d0ca]'
                 }`}
               >

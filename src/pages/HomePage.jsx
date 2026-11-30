@@ -48,24 +48,24 @@ export default function HomePage() {
   return (
     <>
       {/* Hero */}
-      <section className="border-b border-line">
-        <div className="wrap py-14 md:py-20 grid grid-cols-1 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] gap-12 lg:gap-16 items-center">
+      <section className="hero-section border-b border-line">
+        <div className="wrap relative z-10 py-10 md:py-14 grid grid-cols-1 md:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] gap-8 lg:gap-12 items-center">
           <div>
             <p className="inline-flex items-center gap-2 text-[15px] text-brand font-medium">
               <Icon name="shieldCheck" size={19} strokeWidth={1.8} />
               Registered charitable trust, Reg. No. {TRUST_INFO.registrationNo}
             </p>
-            <h1 className="mt-5 max-w-[14ch]">Learn acupressure the proper way, close to home</h1>
-            <p className="lead mt-6">
+            <h1 className="mt-4 max-w-[14ch]">Learn acupressure the proper way, close to home</h1>
+            <p className="lead mt-5">
               Certificate and diploma courses in acupressure, Sujok and reflexology, taught by experienced
               practitioners in Hindi and English at {TRUST_INFO.stats.affiliatedCentres} centres across India.
             </p>
-            <div className="mt-8 flex flex-wrap items-center gap-3">
+            <div className="mt-6 flex flex-wrap items-center gap-3">
               <a href="#courses" className="btn btn-primary">See courses and fees</a>
               <Link to="/workshops" className="btn btn-outline">Upcoming workshops</Link>
             </div>
 
-            <dl className="mt-12 grid grid-cols-3 max-w-md border-t border-line pt-6">
+            <dl className="mt-9 grid grid-cols-3 max-w-md border-t border-line pt-5">
               <div>
                 <dt className="text-[14px] text-muted">Students trained</dt>
                 <dd className="text-[1.6rem] font-bold leading-tight mt-1">{TRUST_INFO.stats.certifiedStudents}</dd>
