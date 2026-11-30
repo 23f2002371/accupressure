@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
 import Icon from '../components/Icon';
 import CoursePicker from '../components/CoursePicker';
@@ -6,9 +6,6 @@ import { TRUST_INFO, WORKSHOPS, BRANCHES } from '../data/portalData';
 
 const HERO_IMAGE =
   'https://lh3.googleusercontent.com/aida-public/AB6AXuBkoftlHVaFqxW7yspeKpmSMtcosx6ELK1QviMbeqJugkE6PTJSv2ohKIJV1hWNraRLr8PiRFqJmbu6xt_vXOIbROsXLMdaEVqo2s72mE8VxjK6kvEU_lZ2jFZIKcEU-NLZAGTeZwg8iZNV17W4BZBqH8wZ7Q2skIVLbTJgDbf3k3f-FZXedr268BbCzgGIFFE6Klo3rOYjVSVxcH6n4-zSCtW35HBD349RQVb4ZOI';
-
-const CERT_IMAGE =
-  'https://lh3.googleusercontent.com/aida-public/AB6AXuAk2byf5mr2aN7B33PFzQllFeN31llVTHbaqt_NI9ahgzsbNYOfJYG1bQemxpxq9CcFlN6mAaXO_XgpGzFWzP9B5JlART3Wl8tICAy9SJ9bQ5F16fZl3nUeh3ohqg_k8G5dfXiJa1PkopMjUXldBBad5GtgLzqC9nGlLm7HkML0lteOV--3ER1oNzKQU2SFgkZYmn5JtzQZTGyc_K-N9KedN3thtTiySN2E_usgbk4';
 
 const REASONS = [
   {
@@ -29,20 +26,6 @@ const REASONS = [
 ];
 
 export default function HomePage() {
-  const [certInput, setCertInput] = useState('');
-  const [certResult, setCertResult] = useState(null);
-
-  const handleVerify = (e) => {
-    e.preventDefault();
-    const id = certInput.trim() ? certInput.trim().toUpperCase() : 'ACT-2026-0841';
-    setCertResult({
-      name: id === 'ACT-2026-0841' ? 'Jessica Lynne Thompson' : 'Verified Trust Practitioner',
-      course: 'Diploma in Acupressure Therapy (DAT)',
-      certId: id,
-      issueDate: '15 August 2024',
-    });
-  };
-
   const nextWorkshops = WORKSHOPS.slice(0, 3);
 
   return (
@@ -153,50 +136,6 @@ export default function HomePage() {
               </li>
             ))}
           </ul>
-        </div>
-      </section>
-
-      {/* Certificate check */}
-      <section id="verify" className="section scroll-mt-16">
-        <div className="wrap grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-          <div>
-            <h2>Check a certificate</h2>
-            <p className="lead mt-3">
-              Enter the certificate ID printed below the QR code to confirm it was issued by the Trust.
-            </p>
-
-            <form onSubmit={handleVerify} className="mt-8 flex flex-col sm:flex-row gap-3 max-w-lg">
-              <label htmlFor="cert-id" className="sr-only">Certificate ID</label>
-              <input
-                id="cert-id"
-                type="text"
-                value={certInput}
-                onChange={(e) => setCertInput(e.target.value)}
-                placeholder="e.g. ACT-2026-0841"
-                className="input flex-1"
-              />
-              <button type="submit" className="btn btn-primary">Check</button>
-            </form>
-
-            {certResult && (
-              <div className="mt-5 max-w-lg box p-5 border-brand/30 bg-brand-soft/40 fade-in" role="status">
-                <p className="flex items-center gap-2 font-semibold text-brand">
-                  <Icon name="check" size={20} strokeWidth={2.2} />
-                  Valid certificate
-                </p>
-                <dl className="mt-4 grid grid-cols-2 gap-x-6 gap-y-3 text-[15px]">
-                  <div><dt className="text-muted">Name</dt><dd className="font-semibold">{certResult.name}</dd></div>
-                  <div><dt className="text-muted">Certificate ID</dt><dd className="font-semibold">{certResult.certId}</dd></div>
-                  <div><dt className="text-muted">Course</dt><dd className="font-semibold">{certResult.course}</dd></div>
-                  <div><dt className="text-muted">Issued on</dt><dd className="font-semibold">{certResult.issueDate}</dd></div>
-                </dl>
-              </div>
-            )}
-          </div>
-
-          <div className="box p-3 max-w-md lg:ml-auto">
-            <img src={CERT_IMAGE} alt="Sample Trust diploma certificate" className="w-full h-auto rounded-lg" />
-          </div>
         </div>
       </section>
 

@@ -22,7 +22,12 @@
 
 html {
   scroll-behavior: smooth;
+  scrollbar-width: none;
   -webkit-text-size-adjust: 100%;
+}
+
+html::-webkit-scrollbar {
+  display: none;
 }
 
 body {
