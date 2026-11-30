@@ -49,7 +49,7 @@ export default function CoursesPage() {
                 <article
                   key={course.id}
                   className={`rounded-card border bg-white overflow-hidden transition-colors ${
-                    isSelected ? 'border-haldi shadow-[inset_4px_0_0_#d99a1e]' : 'border-line'
+                    isSelected ? 'border-haldi shadow-[inset_4px_0_0_#c87941]' : 'border-line'
                   }`}
                 >
                   <div className="grid grid-cols-1 md:grid-cols-[260px_minmax(0,1fr)] lg:grid-cols-[300px_minmax(0,1fr)_220px]">

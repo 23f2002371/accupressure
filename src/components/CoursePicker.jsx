@@ -58,9 +58,9 @@ export default function CoursePicker() {
   const apply = (course) => navigate(`/register?item=${encodeURIComponent(course.title)}`);
 
   return (
-    <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,5fr)_minmax(0,7fr)] gap-8 lg:gap-12 items-start">
+    <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,0.92fr)_minmax(0,1.08fr)] gap-6 lg:gap-8 items-start">
       {/* Course list */}
-      <ul className="flex flex-col gap-3" role="listbox" aria-label="Courses">
+      <ul className="box p-3 sm:p-4 flex flex-col gap-3" role="listbox" aria-label="Courses">
         {COURSES.map((course) => {
           const active = course.id === selectedId;
           return (
@@ -72,7 +72,7 @@ export default function CoursePicker() {
                 onClick={() => setSelectedId(course.id)}
                 className={`relative w-full text-left rounded-xl border px-5 py-4 transition-colors ${
                   active
-                    ? 'bg-haldi-soft border-haldi shadow-[inset_4px_0_0_#d99a1e]'
+                    ? 'bg-haldi-soft border-haldi shadow-[inset_4px_0_0_#c87941]'
                     : 'bg-white border-line hover:border-[#c4d0ca]'
                 }`}
               >
@@ -103,7 +103,7 @@ export default function CoursePicker() {
       </ul>
 
       {/* Details panel (large screens) */}
-      <div className="hidden lg:block box p-7 lg:sticky lg:top-24">
+      <div className="hidden lg:block box p-6 lg:p-7 lg:sticky lg:top-24">
         <CourseDetail course={selected} onApply={apply} />
       </div>
     </div>

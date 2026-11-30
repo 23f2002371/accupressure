@@ -59,7 +59,7 @@ export default function WorkshopsPage() {
               return (
                 <article
                   key={ws.id}
-                  className={`rounded-card border bg-white overflow-hidden ${isSelected ? 'border-haldi shadow-[inset_4px_0_0_#d99a1e]' : 'border-line'}`}
+                  className={`rounded-card border bg-white overflow-hidden ${isSelected ? 'border-haldi shadow-[inset_4px_0_0_#c87941]' : 'border-line'}`}
                 >
                   <div className="grid grid-cols-1 md:grid-cols-[96px_minmax(0,1fr)_auto] gap-0">
                     <div className="hidden md:flex flex-col items-center justify-start pt-7 border-r border-line bg-wash">

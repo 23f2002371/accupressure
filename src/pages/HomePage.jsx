@@ -52,7 +52,7 @@ export default function HomePage() {
         <div className="wrap py-14 md:py-20 grid grid-cols-1 lg:grid-cols-[minmax(0,1.05fr)_minmax(0,0.95fr)] gap-12 lg:gap-16 items-center">
           <div>
             <p className="inline-flex items-center gap-2 text-[15px] text-brand font-medium">
-              <Icon name="point" size={18} />
+              <Icon name="shieldCheck" size={19} strokeWidth={1.8} />
               Registered charitable trust, Reg. No. {TRUST_INFO.registrationNo}
             </p>
             <h1 className="mt-5 max-w-[14ch]">Learn acupressure the proper way, close to home</h1>
@@ -95,7 +95,7 @@ export default function HomePage() {
       {/* Courses: every course listed, click to see details */}
       <section id="courses" className="section section-wash scroll-mt-16">
         <div className="wrap">
-          <div className="max-w-2xl mb-10">
+          <div className="max-w-2xl mb-9">
             <h2>Explore certified programs</h2>
             <p className="lead mt-3">Pick a course to see its duration, fee and syllabus.</p>
           </div>

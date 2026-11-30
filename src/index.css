@@ -7,16 +7,16 @@
    Base
    --------------------------------------------------------------- */
 :root {
-  --ink: #1c2522;
-  --muted: #5b6762;
-  --faint: #8a9590;
-  --line: #dde5e1;
-  --wash: #f4f8f6;
-  --brand: #0b5d55;
-  --brand-dark: #084840;
-  --brand-soft: #e3efeb;
-  --haldi: #d99a1e;
-  --haldi-soft: #fbf1dc;
+  --ink: #243044;
+  --muted: #607080;
+  --faint: #8c99a8;
+  --line: #e1e6ec;
+  --wash: #f5f7fa;
+  --brand: #365b86;
+  --brand-dark: #28466a;
+  --brand-soft: #e7eef7;
+  --haldi: #c87941;
+  --haldi-soft: #f8ebe2;
   --danger: #b42318;
 }
 
@@ -27,7 +27,7 @@ html {
 
 body {
   margin: 0;
-  background: #ffffff;
+  background: #fdfcfb;
   color: var(--ink);
   font-family: "Anek Latin", "Anek Devanagari", system-ui, -apple-system, "Segoe UI", sans-serif;
   font-size: 17px;
@@ -93,12 +93,17 @@ p { margin: 0; }
    --------------------------------------------------------------- */
 .wrap {
   width: 100%;
-  max-width: 1160px;
+  max-width: 1180px;
   margin-inline: auto;
   padding-inline: 20px;
 }
 @media (min-width: 640px) {
   .wrap { padding-inline: 32px; }
+}
+
+@media (min-width: 1024px) and (max-width: 1279px) {
+  .wrap { padding-inline: 24px; }
+  .section { padding-block: 64px; }
 }
 
 .section {
@@ -111,6 +116,10 @@ p { margin: 0; }
 .section-wash {
   background: var(--wash);
   border-block: 1px solid var(--line);
+}
+
+.bg-footer {
+  background: #1f2c3d;
 }
 
 .lead {

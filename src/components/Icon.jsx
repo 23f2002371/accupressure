@@ -96,6 +96,12 @@ const PATHS = {
       <circle cx="12" cy="12" r="1.2" fill="currentColor" stroke="none" />
     </>
   ),
+  shieldCheck: (
+    <>
+      <path d="M12 3.5l7 3v5.2c0 4.3-2.8 7.3-7 8.8-4.2-1.5-7-4.5-7-8.8V6.5l7-3z" />
+      <path d="M8.5 12l2.2 2.2 4.8-5" />
+    </>
+  ),
   hand: (
     <>
       <path d="M8 13V5.8a1.3 1.3 0 0 1 2.6 0V11M10.6 10.5V4.3a1.3 1.3 0 0 1 2.6 0v6.2M13.2 10.5V5.3a1.3 1.3 0 0 1 2.6 0V12" />
